@@ -1,16 +1,16 @@
 (function () {
   // Change these to your friends' photo file names. Add or remove lines as needed.
   var PHOTOS = [
-    'friend1.jpg',
-    'friend2.jpg',
-    'friend3.jpg',
-    'friend4.jpg',
-    'friend5.jpg',
-    'friend6.jpg',
-    'friend7.jpg',
-    'friend8.jpg',
-    'friend9.jpg',
-    'friend10.jpg',
+    'friend1.jpeg',
+    'friend2.jpeg',
+    'friend3.jpeg',
+    'friend4.jpeg',
+    'friend5.jpeg',
+    'friend6.jpeg',
+    'friend7.jpeg',
+    'friend8.jpeg',
+    'friend9.jpeg',
+    'friend10.jpeg',
   ];
 
   // Keep only one wish
